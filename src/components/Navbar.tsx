@@ -45,7 +45,7 @@ export default function Navbar() {
       className="fixed w-full top-0 z-50"
       style={{ background: 'rgba(5,8,22,0.7)', backdropFilter: 'blur(20px)', borderBottom: '1px solid rgba(255,255,255,0.06)' }}
     >
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-20">
           <a href="#" className="text-2xl font-black tracking-tighter bg-clip-text text-transparent"
             style={{ backgroundImage: 'linear-gradient(135deg, #22d3ee, #818cf8, #c084fc)' }}>

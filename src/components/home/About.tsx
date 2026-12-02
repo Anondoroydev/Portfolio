@@ -4,21 +4,21 @@ import { aboutCards } from '../../constants'
 
 export default function About() {
   return (
-    <section id="about" className="pt-16 pb-32">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <section id="about" className="pt-8 pb-32">
+      <div className="max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-8">
         <motion.div initial="hidden" whileInView="visible" viewport={{ once: true, margin: '-80px' }} variants={fadeUp}>
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
+          <div className="grid grid-cols-1 lg:grid-cols-[0.9fr_1.1fr] gap-12 items-center">
 
             {/* LEFT — Profile image + bio */}
             <div className="flex flex-col items-center lg:items-start">
               {/* Profile image with orbital ring */}
-              <div className="relative mb-10 flex items-center justify-center">
+              <div className="relative mb-10 flex items-center justify-center lg:self-center lg:-translate-x-12">
                 {/* Outer rotating ring */}
                 <motion.div
                   animate={{ rotate: 360 }}
                   transition={{ duration: 12, repeat: Infinity, ease: 'linear' }}
                   className="absolute"
-                  style={{ width: 280, height: 280 }}
+                  style={{ width: 320, height: 320 }}
                 >
                   <svg viewBox="0 0 280 280" className="w-full h-full">
                     <circle cx="140" cy="140" r="130" fill="none"
@@ -35,7 +35,7 @@ export default function About() {
                 </motion.div>
 
                 {/* Profile picture */}
-                <div className="relative w-52 h-52 rounded-full overflow-hidden z-10"
+                <div className="relative w-60 h-60 rounded-full overflow-hidden z-10"
                   style={{ border: '2px solid rgba(34,211,238,0.3)', boxShadow: '0 0 40px rgba(34,211,238,0.15)' }}>
                   <img src="/avatar.png" alt="Anondo" className="w-full h-full object-cover object-top" />
                   <div className="absolute inset-0 bg-gradient-to-b from-transparent to-slate-950/40" />

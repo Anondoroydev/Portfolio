@@ -4,13 +4,13 @@ import { Download, Layout, Cpu, Database, Cloud, Code } from 'lucide-react'
 
 export default function Hero() {
   return (
-    <section id="hero" className="relative min-h-[80vh] flex items-center pt-24 pb-0 overflow-hidden bg-[#050816]">
+    <section id="hero" className="relative min-h-[72vh] flex items-center pt-24 pb-0 overflow-hidden bg-[#050816]">
       {/* Subtle Background Gradients - for seamless transition */}
       <div className="absolute inset-0 pointer-events-none">
         <div className="absolute top-0 left-0 w-[500px] h-[500px] bg-cyan-500/5 rounded-full blur-[140px]" />
       </div>
 
-      <div className="relative z-10 px-4 mx-auto w-full max-w-7xl sm:px-6 lg:px-8">
+      <div className="relative z-10 px-4 mx-auto w-full max-w-[1600px] sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 gap-12 items-center lg:grid-cols-2 lg:gap-20">
           
           <motion.div
@@ -62,7 +62,7 @@ export default function Hero() {
             transition={{ duration: 1, delay: 0.2 }}
             className="flex justify-center lg:justify-end"
           >
-            <div className="relative w-full max-w-[450px] aspect-square flex items-center justify-center">
+            <div className="relative w-full max-w-[500px] aspect-square flex items-center justify-center lg:-translate-x-24 xl:-translate-x-36">
               
               {/* Outer Deep Ambient Glow */}
               <div className="absolute inset-4 bg-cyan-500/10 blur-[80px] rounded-full animate-pulse" />
@@ -90,7 +90,7 @@ export default function Hero() {
                   ]
                 }}
                 transition={{ duration: 6, repeat: Infinity, ease: 'easeInOut' }}
-                className="flex overflow-hidden relative justify-center items-center p-8 w-64 h-64 rounded-full border backdrop-blur-sm md:w-80 md:h-80 bg-slate-950/20 border-cyan-500/10 group"
+                className="flex overflow-hidden relative justify-center items-center p-4 w-72 h-72 rounded-full border backdrop-blur-sm md:w-96 md:h-96 bg-slate-950/20 border-cyan-500/10 group"
               >
                 {/* Background Pattern */}
                 <div className="absolute inset-0 opacity-20 pointer-events-none" 
@@ -98,7 +98,7 @@ export default function Hero() {
                 <img 
                   src="/react-core.png" 
                   alt="Tech Core" 
-                  className="w-full h-full object-contain relative z-10 drop-shadow-[0_0_40px_rgba(34,211,238,0.4)] animate-[spin_20s_linear_infinite]"
+                  className="w-[85%] h-[85%] max-w-none object-contain relative z-10 drop-shadow-[0_0_40px_rgba(34,211,238,0.4)] animate-[spin_20s_linear_infinite]"
                 />
 
                 <motion.div 

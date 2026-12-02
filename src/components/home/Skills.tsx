@@ -5,7 +5,7 @@ import { skills1, skills2 } from '../../constants'
 export default function Skills() {
   return (
     <section id="skills" className="pb-32">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-8">
         <motion.div initial="hidden" whileInView="visible" viewport={{ once: true, margin: '-80px' }} variants={fadeUp}>
           <div className="text-center mb-16">
             <p className="text-xs font-semibold tracking-[0.3em] uppercase text-indigo-400 mb-3">Skills</p>

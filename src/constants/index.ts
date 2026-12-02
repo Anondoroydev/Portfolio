@@ -98,36 +98,48 @@ export const projects = [
     title: "Nova Horizon SaaS",
     description: "A comprehensive enterprise-grade dashboard featuring real-time data analytics and multi-tenant management.",
     image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=1000&auto=format&fit=crop",
-    tags: ["Next.js", "TypeScript", "PostgreSQL"]
+    tags: ["Next.js", "TypeScript", "PostgreSQL"],
+    githubUrl: undefined,
+    liveUrl: undefined
   },
   {
     title: "EcoSpark Marketplace",
     description: "High-performance e-commerce platform for sustainable products with integrated headless CMS and Stripe.",
     image: "https://images.unsplash.com/photo-1557821552-17105176677c?q=80&w=1000&auto=format&fit=crop",
-    tags: ["React", "Shopify", "Tailwind"]
+    tags: ["React", "Shopify", "Tailwind"],
+    githubUrl: undefined,
+    liveUrl: undefined
   },
   {
     title: "Sentient AI Engine",
     description: "A creative playground for generating AI-driven assets using custom-trained models and streaming responses.",
-    image: "https://images.unsplash.com/photo-1620641788421-7a1c342ea42e?q=80&w=1000&auto=format&fit=crop",
-    tags: ["Python", "React", "AWS"]
+    image: "https://images.unsplash.com/photo-1620641788421-7a1c342ea42e?q=80&w=1000&auto=format&fit=crop1",
+    tags: ["Python", "React", "AWS"],
+    githubUrl: undefined,
+    liveUrl: undefined
   },
   {
     title: "Vortex Crypto Wallet",
     description: "Secure Web3 interface with real-time token tracking, swap functionality, and hardware wallet support.",
     image: "https://images.unsplash.com/photo-1639762681485-074b7f938ba0?q=80&w=1000&auto=format&fit=crop",
-    tags: ["Ethereum", "Web3.js", "Zustand"]
+    tags: ["Ethereum", "Web3.js", "Zustand"],
+    githubUrl: undefined,
+    liveUrl: undefined
   },
   {
     title: "Aura Social Space",
     description: "Next-gen social platform focused on privacy, offering real-time encrypted messaging and community hubs.",
     image: "https://images.unsplash.com/photo-1516251193007-45ef944ab0c6?q=80&w=1000&auto=format&fit=crop",
-    tags: ["Socket.io", "Express", "React"]
+    tags: ["Socket.io", "Express", "React"],
+    githubUrl: undefined,
+    liveUrl: undefined
   },
   {
     title: "Apex Travel Planner",
     description: "An intelligent travel companion with AI-curated itineraries and real-time flight synchronization.",
     image: "https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?q=80&w=1000&auto=format&fit=crop",
-    tags: ["Next.js", "Mapbox", "Prisma"]
+    tags: ["Next.js", "Mapbox", "Prisma"],
+    githubUrl: undefined,
+    liveUrl: undefined
   }
 ]
